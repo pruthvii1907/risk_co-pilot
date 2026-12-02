@@ -1,0 +1,13 @@
+[project]
+name = "risk-copilot"
+version = "0.1.0"
+description = "Audit & Credit Risk Copilot: Gemini agent, custom MCP server, Textual TUI"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2", "openai>=1.40", "textual>=0.86", "rich>=13"]
+
+[project.scripts]
+risk-copilot = "risk_copilot.cli:main"
+risk-copilot-mcp = "risk_copilot.mcp_server:main"
+
+[tool.setuptools]
+packages = ["risk_copilot"]
